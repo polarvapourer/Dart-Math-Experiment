@@ -1,0 +1,10 @@
+@'
+venv/
+__pycache__/
+*.py[cod]
+.env
+.vscode/
+.idea/
+.DS_Store
+recovered_traces_for_audit.txt
+'@ | Set-Content -Path .\.gitignore -Encoding utf8
