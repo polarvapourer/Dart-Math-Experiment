@@ -57,7 +57,7 @@ python dart-math-experiment.py
 
 ### 4. Windows Standalone Executable (Releases)
 
-You can download `dart-math-experiment.exe` directly from the [Releases](../../releases) page instead of setting up Python.
+You can download [dart-math-experiment.exe](https://github.com/polarvapourer/Dart-Math-Experiment/releases/download/v1.0.0/dart-math-experiment.exe) directly from the [Releases](../../releases) page instead of setting up Python.
 
 1. Install [Ollama](https://ollama.com/) and pull the model:
 
