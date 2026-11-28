@@ -7,4 +7,10 @@ __pycache__/
 .idea/
 .DS_Store
 recovered_traces_for_audit.txt
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+*.exe
 '@ | Set-Content -Path .\.gitignore -Encoding utf8

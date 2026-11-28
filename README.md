@@ -54,3 +54,26 @@ ollama pull qwen3.5:4b
 ```bash
 python dart-math-experiment.py
 ```
+
+### 4. Windows Standalone Executable (Releases)
+
+You can download `dart-math-experiment.exe` directly from the [Releases](../../releases) page instead of setting up Python.
+
+1. Install [Ollama](https://ollama.com/) and pull the model:
+
+   ```powershell
+   ollama pull qwen3.5:4b
+   ```
+
+2. With Ollama running, run the executable from PowerShell or Command Prompt (so the summary stays visible when it finishes):
+
+   ```powershell
+   .\dart-math-experiment.exe
+   ```
+
+#### Build the `.exe` yourself
+
+```powershell
+pip install pyinstaller pillow
+pyinstaller --onefile --icon="dart-math-experiment.ico" --name="dart-math-experiment" dart-math-experiment.py
+```
